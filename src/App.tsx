@@ -51,7 +51,7 @@ function Reach() {
       <div className="flex h-11 gap-1.5">
         <a
           href={`mailto:${person.email}`}
-          className="flex flex-1 items-center justify-center rounded-full bg-disc px-5 text-ui font-semibold uppercase text-white transition-transform active:scale-95"
+          className="flex flex-1 items-center justify-center whitespace-nowrap rounded-full bg-disc px-5 text-ui font-semibold uppercase text-white transition-transform active:scale-95"
         >
           Email me →
         </a>
@@ -252,13 +252,13 @@ export default function App() {
         <Header dark={dark} onToggle={toggle} />
 
         <main className={`relative isolate flex flex-1 flex-col ${pad} pt-[clamp(20px,5vh,56px)] text-center`}>
-          <h1 ref={title} className="headline relative z-0 inline-block text-[15vw] md:whitespace-nowrap">
+          <h1 ref={title} className="headline relative z-0 inline-block self-center text-[15vw] md:whitespace-nowrap">
             <span className="block md:inline">Hey, I’m </span>
             <span className="marker">{person.name}</span>
           </h1>
 
           <div className="relative grid flex-1 grid-cols-1 items-end gap-x-8 gap-y-8 text-left md:grid-cols-[1fr_auto_1fr]">
-            <div ref={stageRef} className="stage relative mx-auto aspect-square w-[min(100vw,580px)] md:order-2 md:w-[min(46vw,78svh)]">
+            <div ref={stageRef} className="stage relative mx-auto aspect-square md:self-start w-[min(100vw,580px)] md:order-2 md:w-[min(46vw,78svh)]">
               <p
                 className={`hint absolute top-[24%] right-[-2%] rotate-6 font-serif text-[clamp(17px,1.5vw,22px)] italic md:right-[-8%] ${
                   mood.pulls ? 'translate-y-2 opacity-0' : ''
