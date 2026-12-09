@@ -1,8 +1,10 @@
-# React + Vite
+# Mohammad Abbasi — portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Vite + React 19 + TypeScript + Tailwind v4. The hero is a raw WebGL2 "stretchable face" (src/face/engine.ts); the expression cut-outs live in public/faces and the landmarks that match them are `rig` in src/content.ts.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+npm install
+npm run dev
+npm run lint   # tsc --noEmit
+npm run build
+```
